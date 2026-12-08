@@ -155,17 +155,20 @@ A platform concept focused on helping users explore and develop startup ideas.
 
 ---
 
+
 ## `05` / CONTRIBUTION ACTIVITY
 
-<div align="center">
+<h2 align="center">MY 3D CONTRIBUTION WORLD</h2>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SHIVASPANNEERSELVAM&bg_color=0D1117&color=42A5FF&line=1677FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<div align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg"
+       width="100%"
+       alt="3D animated contribution graph"/>
+</div>
 
 ### Contribution Snake
 
-<img src="https://raw.githubusercontent.com/SHIVASPANNEERSELVAM/SHIVASPANNEERSELVAM/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation" />
-
-</div>
+<img src="https://raw.githubusercontent.com/SHIVASPANNEERSELVAM/SHIVASPANNEERSELVAM/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
 
 ---
 
